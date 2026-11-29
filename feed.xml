@@ -6,7 +6,22 @@
 <atom:link href="https://raw.githubusercontent.com/haloworld-C/NewsFeed/main/feed.xml" rel="self" type="application/rss+xml"/>
 <description>个人 AI 推送：每日重要新闻 + 每周 Great Books 深度解读。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 28 Nov 2026 09:39:10 +0800</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:00:00 +0800</lastBuildDate>
+
+<item>
+<title>Great Books｜《韩非子》：制度为何不能只依赖好人</title>
+<link>https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-11-29-hanfeizi-institutions-not-sages.md</link>
+<guid isPermaLink="true">https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-11-29-hanfeizi-institutions-not-sages.md</guid>
+<pubDate>Sun, 29 Nov 2026 09:00:00 +0800</pubDate>
+<category>Great Books</category>
+<category>中国经典</category>
+<category>政治思想</category>
+<category>韩非子</category>
+<category>法家</category>
+<category>制度</category>
+<description><![CDATA[韩非不否认忠臣与贤人存在，而是认为稀少的好人不足以成为大规模政治秩序的日常基础。本期从战国官僚国家的形成出发，辨析“法、术、势”：公开标准、行政考核与职位权力如何让治理摆脱个人好恶；同时揭示其核心悖论——韩非试图用制度约束所有臣民，却把最终判断权交给最难被约束的君主。文章还将其与儒家、马基雅维利、霍布斯及《安提戈涅》对读，讨论指标异化、信息封闭、权力纠错，以及真正可靠的制度为何既不等待圣人，也不能假定掌权者不会犯错。]]></description>
+</item>
+
 
 <item>
 <title>每日新闻 · 2026-11-28（国内 2 条 + 国外 2 条）</title>

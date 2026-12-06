@@ -6,7 +6,22 @@
 <atom:link href="https://raw.githubusercontent.com/haloworld-C/NewsFeed/main/feed.xml" rel="self" type="application/rss+xml"/>
 <description>个人 AI 推送：每日重要新闻 + 每周 Great Books 深度解读。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 05 Dec 2026 09:40:39 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0800</lastBuildDate>
+
+<item>
+<title>Great Books｜《弗兰肯斯坦》：创造者为何不能抛弃自己的造物</title>
+<link>https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-06-frankenstein-creator-responsibility.md</link>
+<guid isPermaLink="true">https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-06-frankenstein-creator-responsibility.md</guid>
+<pubDate>Sun, 06 Dec 2026 09:00:00 +0800</pubDate>
+<category>Great Books</category>
+<category>文学</category>
+<category>科技与人性</category>
+<category>弗兰肯斯坦</category>
+<category>人工智能</category>
+<category>责任</category>
+<description><![CDATA[《弗兰肯斯坦》的悲剧并不始于维克多创造生命，而始于生命睁眼后他立即逃走：技术成功了，责任却被留在实验室。本期从造物的语言学习、嵌套叙事、女性与生育、沃尔顿的返航出发，讨论怪物如何在遗弃和排斥中生成，同时保留其对暴力选择的责任。文章谨慎连接人工智能与自主系统，重点不在“机器会复仇”，而在开发者能否承担部署、反馈和长期后果；并与《列子·汤问》偃师造人对读，比较可拆解的技术奇观与进入伦理关系的自主造物。]]></description>
+</item>
+
 
 <item>
 <title>每日新闻 · 2026-12-05（国内 2 条 + 国外 2 条）</title>

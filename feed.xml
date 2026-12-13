@@ -6,8 +6,22 @@
 <atom:link href="https://raw.githubusercontent.com/haloworld-C/NewsFeed/main/feed.xml" rel="self" type="application/rss+xml"/>
 <description>个人 AI 推送：每日重要新闻 + 每周 Great Books 深度解读。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 12 Dec 2026 09:37:42 +0800</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0800</lastBuildDate>
 
+
+<item>
+<title>Great Books｜《周易》：如何把变化本身变成可以理解的秩序</title>
+<link>https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-13-yijing-order-of-change.md</link>
+<guid isPermaLink="true">https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-13-yijing-order-of-change.md</guid>
+<pubDate>Sun, 13 Dec 2026 09:00:00 +0800</pubDate>
+<category>Great Books</category>
+<category>中国经典</category>
+<category>哲学</category>
+<category>周易</category>
+<category>变化</category>
+<category>宇宙观</category>
+<description><![CDATA[《周易》并不首先提供一个静止的世界模型，而是追问有限的人如何在持续变化、信息不完备的处境中行动。本期严格区分西周卦爻辞、《易传》及后世易学，讨论卦象为何更像情境地图，乾龙坤马如何表达创造与承载，吉凶怎样取决于时、位与关系；同时说明占筮作为决策仪式的意义及其与科学预测的边界，并比较赫拉克利特与现代系统思维，分析《周易》作为中国思想主干源头的影响、解释弹性与确认偏误风险。]]></description>
+</item>
 <item>
 <title>每日新闻 · 2026-12-12（国内 2 条 + 国外 2 条）</title>
 <link>https://github.com/haloworld-C/NewFeed/blob/main/news/2026-12-12.md</link>

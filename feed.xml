@@ -6,9 +6,24 @@
 <atom:link href="https://raw.githubusercontent.com/haloworld-C/NewsFeed/main/feed.xml" rel="self" type="application/rss+xml"/>
 <description>个人 AI 推送：每日重要新闻 + 每周 Great Books 深度解读。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 19 Dec 2026 09:42:51 +0800</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:00:00 +0800</lastBuildDate>
 
 
+
+<item>
+<title>Great Books｜《道德经》：无为不是不作为，而是权力学会停止</title>
+<link>https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-20-daodejing-power-without-coercion.md</link>
+<guid isPermaLink="true">https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-20-daodejing-power-without-coercion.md</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0800</pubDate>
+<category>Great Books</category>
+<category>中国经典</category>
+<category>哲学</category>
+<category>政治思想</category>
+<category>道德经</category>
+<category>无为</category>
+<category>权力</category>
+<description><![CDATA[接续《周易》对变化的思考，本期追问《道德经》的核心难题：当人掌握知识、技术和权力后，为什么越想控制，秩序有时反而越脆弱？文章从郭店楚简、马王堆帛书与王弼本的文本层次出发，重新解释道、无、有、柔弱和无为，讨论语言作为权力分配机制、统一如何为差异留出空间，以及老子政治哲学对现代组织和技术治理的启发。同时辨析无为滑向不作为、愚民术与隐形统治的风险，并给出问题驱动式原著阅读路径。]]></description>
+</item>
 <item>
 <title>每日新闻 · 2026-12-19（国内 2 条 + 国外 2 条）</title>
 <link>https://github.com/haloworld-C/NewFeed/blob/main/news/2026-12-19.md</link>

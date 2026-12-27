@@ -6,7 +6,21 @@
 <atom:link href="https://raw.githubusercontent.com/haloworld-C/NewsFeed/main/feed.xml" rel="self" type="application/rss+xml"/>
 <description>个人 AI 推送：每日重要新闻 + 每周 Great Books 深度解读。</description>
 <language>zh-cn</language>
-<lastBuildDate>Sat, 26 Dec 2026 09:36:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:03:05 +0800</lastBuildDate>
+
+<item>
+<title>Great Books｜蒙田《随笔集》：当自我不再是答案，而是证据</title>
+<link>https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-27-montaigne-essays-judgment.md</link>
+<guid isPermaLink="true">https://github.com/haloworld-C/NewsFeed/blob/main/great-books/2026-12-27-montaigne-essays-judgment.md</guid>
+<pubDate>Sun, 27 Dec 2026 09:03:05 +0800</pubDate>
+<category>Great Books</category>
+<category>哲学</category>
+<category>文学</category>
+<category>蒙田</category>
+<category>现代自我</category>
+<category>判断</category>
+<description>继但丁之后，本期读蒙田《随笔集》，看一个早期现代人如何把自己的习惯、情感与判断变成可以重新检查的材料。从《论食人族》《论悔恨》和《论经验》入手，文章讨论法国宗教战争中的确信与暴力，区分跨文化理解与道德相对主义，也追问个别经验怎样修正规则而不取代规则。通过与《神曲》和《庄子·齐物论》对读，文章辨析这种对判断的怀疑何以支持宽容，又何以可能成为依从旧秩序的理由，最后给出一条以论证转折为线索的原著阅读路线。</description>
+</item>
 
 <item>
 <title>每日新闻 · 2026-12-26（国内 2 条 + 国外 2 条）</title>
